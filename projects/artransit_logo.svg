@@ -1,27 +1,26 @@
-<svg width="934" height="981" viewBox="0 0 934 981" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M734 0C844.457 1.18545e-05 934 89.5431 934 200V781C934 891.457 844.457 981 734 981H200C89.5431 981 3.2705e-06 891.457 0 781V200C0 89.5431 89.5431 0 200 0H734Z" fill="#2B2B2B"/>
-<path d="M527.5 797L845.5 789C841.122 582.563 818.807 511.378 735.5 475C641.476 418.974 521.118 399.978 245 374C172.508 371.638 139.977 377.129 88 392C262.476 399.07 350.197 411.852 481.5 451C591.891 494.247 588.286 583.604 527.5 797Z" fill="url(#paint0_linear_92_19)" stroke-width="9" stroke="url(#paint1_linear_92_19)"/>
-<path d="M197.651 292.721L256.841 328.37C263.506 332.384 272 327.584 272 319.804V245.48C272 237.534 263.181 232.762 256.53 237.108L197.34 275.784C191.167 279.817 191.334 288.917 197.651 292.721Z" stroke-width="10" stroke="url(#paint2_radial_92_19)"/>
-<path d="M707.651 383.721L766.841 419.37C773.506 423.384 782 418.584 782 410.804V336.48C782 328.534 773.181 323.762 766.53 328.108L707.34 366.784C701.167 370.817 701.334 379.917 707.651 383.721Z" stroke-width="10" stroke="url(#paint3_radial_92_19)"/>
-<path d="M464.651 315.721L523.841 351.37C530.506 355.384 539 350.584 539 342.804V268.48C539 260.534 530.181 255.762 523.53 260.108L464.34 298.784C458.167 302.817 458.334 311.917 464.651 315.721Z" stroke-width="10" stroke="url(#paint4_radial_92_19)"/>
+<svg width="764" height="575" viewBox="0 0 764 575" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M440.738 570L758.738 562C754.36 355.563 732.045 284.378 648.738 248C554.714 191.974 434.356 172.978 158.238 147C85.7454 144.638 53.2144 150.129 1.23779 165C175.714 172.07 263.435 184.852 394.738 224C505.129 267.247 501.524 356.604 440.738 570Z" fill="url(#paint0_linear_102_2)" stroke-width="9" stroke="url(#paint1_linear_102_2)"/>
+<path d="M110.888 65.7213L170.079 101.37C176.743 105.384 185.238 100.584 185.238 92.8037V18.4796C185.238 10.5344 176.419 5.76224 169.768 10.1082L110.578 48.7836C104.405 52.8172 104.571 61.9169 110.888 65.7213Z" stroke-width="10" stroke="url(#paint2_radial_102_2)"/>
+<path d="M620.888 156.721L680.079 192.37C686.743 196.384 695.238 191.584 695.238 183.804V109.48C695.238 101.534 686.419 96.7622 679.768 101.108L620.578 139.784C614.405 143.817 614.571 152.917 620.888 156.721Z" stroke-width="10" stroke="url(#paint3_radial_102_2)"/>
+<path d="M377.888 88.7213L437.079 124.37C443.743 128.384 452.238 123.584 452.238 115.804V41.4796C452.238 33.5344 443.419 28.7622 436.768 33.1082L377.578 71.7836C371.405 75.8172 371.571 84.9169 377.888 88.7213Z" stroke-width="10" stroke="url(#paint4_radial_102_2)"/>
 <defs>
-<linearGradient id="paint0_linear_92_19" x1="466.75" y1="373.472" x2="466.75" y2="797" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint0_linear_102_2" x1="379.988" y1="146.472" x2="379.988" y2="570" gradientUnits="userSpaceOnUse">
 <stop stop-color="#6BFD6B"/>
 <stop offset="1" stop-color="#507437" stop-opacity="0.56"/>
 </linearGradient>
-<linearGradient id="paint1_linear_92_19" x1="466.75" y1="373.472" x2="466.75" y2="797" gradientUnits="userSpaceOnUse">
+<linearGradient id="paint1_linear_102_2" x1="379.988" y1="146.472" x2="379.988" y2="570" gradientUnits="userSpaceOnUse">
 <stop stop-color="#38F013"/>
 <stop offset="1" stop-color="#2ED10D" stop-opacity="0.12"/>
 </linearGradient>
-<radialGradient id="paint2_radial_92_19" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(228 282.25) rotate(90) scale(55.25 44)">
+<radialGradient id="paint2_radial_102_2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(141.238 55.25) rotate(90) scale(55.25 44)">
 <stop stop-color="#38F013"/>
 <stop offset="0.798077" stop-color="#2ED10D" stop-opacity="0.67"/>
 </radialGradient>
-<radialGradient id="paint3_radial_92_19" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(738 373.25) rotate(90) scale(55.25 44)">
+<radialGradient id="paint3_radial_102_2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(651.238 146.25) rotate(90) scale(55.25 44)">
 <stop stop-color="#38F013"/>
 <stop offset="0.798077" stop-color="#2ED10D" stop-opacity="0.67"/>
 </radialGradient>
-<radialGradient id="paint4_radial_92_19" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(495 305.25) rotate(90) scale(55.25 44)">
+<radialGradient id="paint4_radial_102_2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(408.238 78.25) rotate(90) scale(55.25 44)">
 <stop stop-color="#38F013"/>
 <stop offset="0.798077" stop-color="#2ED10D" stop-opacity="0.67"/>
 </radialGradient>
