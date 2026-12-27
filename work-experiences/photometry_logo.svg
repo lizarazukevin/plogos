@@ -1,0 +1,9 @@
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Uploaded to: SVG Repo, www.svgrepo.com, Transformed by: SVG Repo Mixer Tools -->
+<svg xmlns="http://www.w3.org/2000/svg" class="icon" style="vertical-align: middle; fill: currentcolor; overflow: hidden; width: 232px; height: 232px; color: rgb(50, 117, 195);" version="1.1" viewBox="0 0 1024 1024" width="232px" height="232px" fill="#3275c3" stroke="#3275c3" stroke-width="5.12">
+<g id="SVGRepo_bgCarrier" stroke-width="0"/>
+<g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"/>
+<g id="SVGRepo_iconCarrier">
+<path d="M704 896a32 32 0 1 1 64 0 32 32 0 0 1-64 0z m0-192a32 32 0 1 1 64 0 32 32 0 0 1-64 0z m-96 96a32 32 0 0 1 32-32h32a32 32 0 0 1 0 64h-32a32 32 0 0 1-32-32z m160 0a32 32 0 0 1 32-32h32a32 32 0 0 1 0 64h-32a32 32 0 0 1-32-32z m-224-384a32 32 0 0 1 32-32h128a32 32 0 0 1 0 64h-128a32 32 0 0 1-32-32zM160 416a32 32 0 0 1 32-32h128a32 32 0 0 1 0 64H192a32 32 0 0 1-32-32z m128-96a32 32 0 0 1 32-32h64a32 32 0 1 1 0 64h-64a32 32 0 0 1-32-32z m0 192a32 32 0 0 1 32-32h64a32 32 0 0 1 0 64h-64a32 32 0 0 1-32-32z m192-192a32 32 0 0 1 32-32h64a32 32 0 1 1 0 64h-64a32 32 0 0 1-32-32z m0 192a32 32 0 0 1 32-32h64a32 32 0 0 1 0 64h-64a32 32 0 0 1-32-32z m-96-288a32 32 0 0 1 32-32h64a32 32 0 0 1 0 64h-64a32 32 0 0 1-32-32z m32 480a32 32 0 1 1 64 0 32 32 0 0 1-64 0z m0-576a32 32 0 1 1 64 0 32 32 0 0 1-64 0z m-32 480a32 32 0 0 1 32-32h64a32 32 0 0 1 0 64h-64a32 32 0 0 1-32-32z"/>
+</g>
+</svg>
